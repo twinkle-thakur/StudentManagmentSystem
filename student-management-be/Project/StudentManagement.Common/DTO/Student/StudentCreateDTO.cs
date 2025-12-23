@@ -1,0 +1,15 @@
+﻿namespace StudentManagement.Common.DTOs.Student
+{
+    public class StudentCreateDTO
+    {
+        public string FirstName { get; set; } = null!;
+        public string LastName { get; set; } = null!;
+        public string Email { get; set; } = null!;
+        public string EnrollMentNumber { get; set; } = null!;
+        public string? Phone { get; set; }
+        public DateTime? DOB { get; set; }
+        public string? Gender { get; set; }
+        public string? Address { get; set; }
+        public int DepartmentId { get; set; }
+    }
+}

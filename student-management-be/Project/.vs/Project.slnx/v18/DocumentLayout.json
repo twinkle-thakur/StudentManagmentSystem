@@ -1,0 +1,1102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\context\\studentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\context\\studentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.common\\dto\\department\\departmentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|solutionrelative:studentmanagement.common\\dto\\department\\departmentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.business\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|solutionrelative:studentmanagement.business\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.business\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|solutionrelative:studentmanagement.business\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.business\\configurations\\iocconfigbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|solutionrelative:studentmanagement.business\\configurations\\iocconfigbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.business\\services\\resultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|solutionrelative:studentmanagement.business\\services\\resultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\repositories\\resultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\repositories\\resultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.common\\dto\\resultdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|solutionrelative:studentmanagement.common\\dto\\resultdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\entities\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\entities\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.common\\dto\\course\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|solutionrelative:studentmanagement.common\\dto\\course\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.api\\controllers\\resultcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\controllers\\resultcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.business\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|solutionrelative:studentmanagement.business\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\repositories\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\repositories\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\repositories\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\repositories\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.business\\services\\enrollmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|solutionrelative:studentmanagement.business\\services\\enrollmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\repositories\\enrollmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\repositories\\enrollmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.common\\dto\\enrollmentdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|solutionrelative:studentmanagement.common\\dto\\enrollmentdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\entities\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\entities\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.api\\controllers\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\controllers\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.business\\services\\facultyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|solutionrelative:studentmanagement.business\\services\\facultyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\repositories\\facultyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\repositories\\facultyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.common\\dto\\faculty\\facultydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|solutionrelative:studentmanagement.common\\dto\\faculty\\facultydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.api\\controllers\\facultycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\controllers\\facultycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\entities\\faculty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\entities\\faculty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.business\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|solutionrelative:studentmanagement.business\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.business\\interfaces\\ienrollmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|solutionrelative:studentmanagement.business\\interfaces\\ienrollmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.api\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.common\\dto\\student\\studentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|solutionrelative:studentmanagement.common\\dto\\student\\studentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.common\\dto\\student\\studentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|solutionrelative:studentmanagement.common\\dto\\student\\studentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\configurations\\iocconfigdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\configurations\\iocconfigdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D3F7748-3B3C-59E3-1F4B-ACAA8E88F5D1}|StudentManagement.Infrastructure\\StudentManagement.Infrastructure.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.infrastructure\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D3F7748-3B3C-59E3-1F4B-ACAA8E88F5D1}|StudentManagement.Infrastructure\\StudentManagement.Infrastructure.csproj|solutionrelative:studentmanagement.infrastructure\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.common\\dto\\student\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|solutionrelative:studentmanagement.common\\dto\\student\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.common\\dto\\student\\userregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|solutionrelative:studentmanagement.common\\dto\\student\\userregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.common\\dto\\student\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|solutionrelative:studentmanagement.common\\dto\\student\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.business\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|solutionrelative:studentmanagement.business\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.business\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|solutionrelative:studentmanagement.business\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.common\\dto\\student\\studentupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|solutionrelative:studentmanagement.common\\dto\\student\\studentupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.business\\interfaces\\iresultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|solutionrelative:studentmanagement.business\\interfaces\\iresultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\interfaces\\iresultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\interfaces\\iresultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\interfaces\\ienrollmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\interfaces\\ienrollmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.business\\interfaces\\ifacultyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|solutionrelative:studentmanagement.business\\interfaces\\ifacultyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D3F7748-3B3C-59E3-1F4B-ACAA8E88F5D1}|StudentManagement.Infrastructure\\StudentManagement.Infrastructure.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.infrastructure\\studentmanagement.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1D3F7748-3B3C-59E3-1F4B-ACAA8E88F5D1}|StudentManagement.Infrastructure\\StudentManagement.Infrastructure.csproj|solutionrelative:studentmanagement.infrastructure\\studentmanagement.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\interfaces\\ifacultyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\interfaces\\ifacultyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.api\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.business\\interfaces\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|solutionrelative:studentmanagement.business\\interfaces\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\interfaces\\icourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\interfaces\\icourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.business\\studentmanagement.business.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D572A9B0-9918-55BD-5DCC-D16C41A4E120}|StudentManagement.Business\\StudentManagement.Business.csproj|solutionrelative:studentmanagement.business\\studentmanagement.business.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.api\\studentmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{71EA3078-3DFA-F992-B91A-AEB7E773A79F}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\studentmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.data\\studentmanagement.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C6DB1A59-B5F5-6EA5-4F94-CF198E3A87AB}|StudentManagement.Data\\StudentManagement.Data.csproj|solutionrelative:studentmanagement.data\\studentmanagement.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|c:\\users\\twinkle thakur\\source\\repos\\project\\studentmanagement.common\\responses\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF2C0030-A2A6-55CE-7598-BE2600890D68}|StudentManagement.Common\\StudentManagement.Common.csproj|solutionrelative:studentmanagement.common\\responses\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "StudentManagement.API\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "StudentManagement.API\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:44:12.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Interfaces\\IStudentService.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Business\\Interfaces\\IStudentService.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Interfaces\\IStudentService.cs",
+              "RelativeToolTip": "StudentManagement.Business\\Interfaces\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:50:15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CourseService.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Services\\CourseService.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Business\\Services\\CourseService.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Services\\CourseService.cs",
+              "RelativeToolTip": "StudentManagement.Business\\Services\\CourseService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAswCcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:31:46.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Business\\Services\\StudentService.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Services\\StudentService.cs",
+              "RelativeToolTip": "StudentManagement.Business\\Services\\StudentService.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAswIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:50:54.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DepartmentCreateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Department\\DepartmentCreateDTO.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Common\\DTO\\Department\\DepartmentCreateDTO.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Department\\DepartmentCreateDTO.cs",
+              "RelativeToolTip": "StudentManagement.Common\\DTO\\Department\\DepartmentCreateDTO.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:21:01.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Entities\\Student.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:55:42.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Context\\StudentDbContext.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Context\\StudentDbContext.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Context\\StudentDbContext.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Context\\StudentDbContext.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA7wCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:54:06.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Repositories\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Repositories\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Repositories\\StudentRepository.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Repositories\\StudentRepository.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAowFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T05:32:14.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "StudentManagement.API\\Program.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Program.cs",
+              "RelativeToolTip": "StudentManagement.API\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T18:09:21.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Entities\\Result.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Entities\\Result.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Entities\\Result.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Entities\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:56:31.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IocConfigBusiness.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Configurations\\IocConfigBusiness.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Business\\Configurations\\IocConfigBusiness.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Configurations\\IocConfigBusiness.cs",
+              "RelativeToolTip": "StudentManagement.Business\\Configurations\\IocConfigBusiness.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T11:10:56.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ResultService.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Services\\ResultService.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Business\\Services\\ResultService.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Services\\ResultService.cs",
+              "RelativeToolTip": "StudentManagement.Business\\Services\\ResultService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAEYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:17:57.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DepartmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Repositories\\DepartmentRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Repositories\\DepartmentRepository.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Repositories\\DepartmentRepository.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Repositories\\DepartmentRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T13:30:48.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Course\\Class1.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Common\\DTO\\Course\\Class1.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Course\\Class1.cs",
+              "RelativeToolTip": "StudentManagement.Common\\DTO\\Course\\Class1.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA6wBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:34:24.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Entities\\Course.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Entities\\Course.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Entities\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:55:56.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CourseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Repositories\\CourseRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Repositories\\CourseRepository.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Repositories\\CourseRepository.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Repositories\\CourseRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:36:18.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ResultController.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Controllers\\ResultController.cs",
+              "RelativeDocumentMoniker": "StudentManagement.API\\Controllers\\ResultController.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Controllers\\ResultController.cs",
+              "RelativeToolTip": "StudentManagement.API\\Controllers\\ResultController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:27:11.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ResultDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\ResultDTOs.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Common\\DTO\\ResultDTOs.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\ResultDTOs.cs",
+              "RelativeToolTip": "StudentManagement.Common\\DTO\\ResultDTOs.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwBgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:14:48.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ResultRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Repositories\\ResultRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Repositories\\ResultRepository.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Repositories\\ResultRepository.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Repositories\\ResultRepository.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAgwC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:15:51.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EnrollmentService.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Services\\EnrollmentService.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Business\\Services\\EnrollmentService.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Services\\EnrollmentService.cs",
+              "RelativeToolTip": "StudentManagement.Business\\Services\\EnrollmentService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:04:31.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EnrollmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Repositories\\EnrollmentRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Repositories\\EnrollmentRepository.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Repositories\\EnrollmentRepository.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Repositories\\EnrollmentRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:02:49.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EnrollmentDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\EnrollmentDTOs.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Common\\DTO\\EnrollmentDTOs.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\EnrollmentDTOs.cs",
+              "RelativeToolTip": "StudentManagement.Common\\DTO\\EnrollmentDTOs.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:01:57.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Entities\\Enrollment.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Entities\\Enrollment.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Entities\\Enrollment.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Entities\\Enrollment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:56:10.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EnrollmentController.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Controllers\\EnrollmentController.cs",
+              "RelativeDocumentMoniker": "StudentManagement.API\\Controllers\\EnrollmentController.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Controllers\\EnrollmentController.cs",
+              "RelativeToolTip": "StudentManagement.API\\Controllers\\EnrollmentController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAowB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:05:18.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FacultyService.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Services\\FacultyService.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Business\\Services\\FacultyService.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Services\\FacultyService.cs",
+              "RelativeToolTip": "StudentManagement.Business\\Services\\FacultyService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAmwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:54:52.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FacultyDTOs.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Faculty\\FacultyDTOs.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Common\\DTO\\Faculty\\FacultyDTOs.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Faculty\\FacultyDTOs.cs",
+              "RelativeToolTip": "StudentManagement.Common\\DTO\\Faculty\\FacultyDTOs.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA5wB0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:51:03.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FacultyController.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Controllers\\FacultyController.cs",
+              "RelativeDocumentMoniker": "StudentManagement.API\\Controllers\\FacultyController.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Controllers\\FacultyController.cs",
+              "RelativeToolTip": "StudentManagement.API\\Controllers\\FacultyController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAqwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:45:49.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FacultyRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Repositories\\FacultyRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Repositories\\FacultyRepository.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Repositories\\FacultyRepository.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Repositories\\FacultyRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwBcAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:52:20.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Faculty.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Entities\\Faculty.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Entities\\Faculty.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Entities\\Faculty.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Entities\\Faculty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:55:30.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Business\\Services\\DepartmentService.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "StudentManagement.Business\\Services\\DepartmentService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:26:17.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Entities\\Department.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Entities\\Department.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Entities\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:55:16.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IEnrollmentService.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Interfaces\\IEnrollmentService.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Business\\Interfaces\\IEnrollmentService.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Interfaces\\IEnrollmentService.cs",
+              "RelativeToolTip": "StudentManagement.Business\\Interfaces\\IEnrollmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:04:08.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "StudentManagement.API\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "StudentManagement.API\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAgwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:44:54.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "StudentCreateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Student\\StudentCreateDTO.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Common\\DTO\\Student\\StudentCreateDTO.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Student\\StudentCreateDTO.cs",
+              "RelativeToolTip": "StudentManagement.Common\\DTO\\Student\\StudentCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:01:53.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "StudentResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Student\\StudentResponseDTO.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Common\\DTO\\Student\\StudentResponseDTO.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Student\\StudentResponseDTO.cs",
+              "RelativeToolTip": "StudentManagement.Common\\DTO\\Student\\StudentResponseDTO.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwA4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:02:40.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Interfaces\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Interfaces\\IStudentRepository.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Interfaces\\IStudentRepository.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Interfaces\\IStudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T05:31:11.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "StudentManagement.API\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "StudentManagement.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:32:23.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DependencyContainer.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Infrastructure\\DependencyContainer.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Infrastructure\\DependencyContainer.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Infrastructure\\DependencyContainer.cs",
+              "RelativeToolTip": "StudentManagement.Infrastructure\\DependencyContainer.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwCIAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:56:01.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IocConfigData.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Configurations\\IocConfigData.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Configurations\\IocConfigData.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Configurations\\IocConfigData.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Configurations\\IocConfigData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T10:59:35.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:23:57.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UserLoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Student\\UserLoginDTO.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Common\\DTO\\Student\\UserLoginDTO.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Student\\UserLoginDTO.cs",
+              "RelativeToolTip": "StudentManagement.Common\\DTO\\Student\\UserLoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:46:47.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "UserRegisterDTO.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Student\\UserRegisterDTO.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Common\\DTO\\Student\\UserRegisterDTO.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Student\\UserRegisterDTO.cs",
+              "RelativeToolTip": "StudentManagement.Common\\DTO\\Student\\UserRegisterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:45:42.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UserResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Student\\UserResponseDTO.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Common\\DTO\\Student\\UserResponseDTO.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Student\\UserResponseDTO.cs",
+              "RelativeToolTip": "StudentManagement.Common\\DTO\\Student\\UserResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:47:20.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Business\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "StudentManagement.Business\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:29:15.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Business\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Services\\UserService.cs",
+              "RelativeToolTip": "StudentManagement.Business\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:30:14.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "StudentUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Student\\StudentUpdateDTO.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Common\\DTO\\Student\\StudentUpdateDTO.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\DTO\\Student\\StudentUpdateDTO.cs",
+              "RelativeToolTip": "StudentManagement.Common\\DTO\\Student\\StudentUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:02:19.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Interfaces\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Interfaces\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Interfaces\\IGenericRepository.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Interfaces\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:57:20.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IResultService.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Interfaces\\IResultService.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Business\\Interfaces\\IResultService.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Interfaces\\IResultService.cs",
+              "RelativeToolTip": "StudentManagement.Business\\Interfaces\\IResultService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:17:33.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "IResultRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Interfaces\\IResultRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Interfaces\\IResultRepository.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Interfaces\\IResultRepository.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Interfaces\\IResultRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:15:19.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IEnrollmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Interfaces\\IEnrollmentRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Interfaces\\IEnrollmentRepository.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Interfaces\\IEnrollmentRepository.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Interfaces\\IEnrollmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:02:27.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "IFacultyService.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Interfaces\\IFacultyService.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Business\\Interfaces\\IFacultyService.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Interfaces\\IFacultyService.cs",
+              "RelativeToolTip": "StudentManagement.Business\\Interfaces\\IFacultyService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:54:24.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "StudentManagement.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Infrastructure\\StudentManagement.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "StudentManagement.Infrastructure\\StudentManagement.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Infrastructure\\StudentManagement.Infrastructure.csproj",
+              "RelativeToolTip": "StudentManagement.Infrastructure\\StudentManagement.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-16T18:15:56.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IFacultyRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Interfaces\\IFacultyRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Interfaces\\IFacultyRepository.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Interfaces\\IFacultyRepository.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Interfaces\\IFacultyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:51:50.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "StudentManagement.API\\Controllers\\CourseController.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "StudentManagement.API\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:45:24.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ICourseService.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Interfaces\\ICourseService.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Business\\Interfaces\\ICourseService.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\Interfaces\\ICourseService.cs",
+              "RelativeToolTip": "StudentManagement.Business\\Interfaces\\ICourseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:38:22.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ICourseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Interfaces\\ICourseRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Interfaces\\ICourseRepository.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Interfaces\\ICourseRepository.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Interfaces\\ICourseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T08:35:35.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:19:49.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Entities\\User.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:54:43.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\Repositories\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "StudentManagement.Data\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA0wCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:57:56.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "StudentManagement.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "StudentManagement.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-16T18:47:46.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "StudentManagement.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\appsettings.json",
+              "RelativeToolTip": "StudentManagement.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-16T18:10:52.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "StudentManagement.Business.csproj",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\StudentManagement.Business.csproj",
+              "RelativeDocumentMoniker": "StudentManagement.Business\\StudentManagement.Business.csproj",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Business\\StudentManagement.Business.csproj",
+              "RelativeToolTip": "StudentManagement.Business\\StudentManagement.Business.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-16T18:25:57.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "StudentManagement.API.csproj",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\StudentManagement.API.csproj",
+              "RelativeDocumentMoniker": "StudentManagement.API\\StudentManagement.API.csproj",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.API\\StudentManagement.API.csproj",
+              "RelativeToolTip": "StudentManagement.API\\StudentManagement.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-16T18:18:36.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "StudentManagement.Data.csproj",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\StudentManagement.Data.csproj",
+              "RelativeDocumentMoniker": "StudentManagement.Data\\StudentManagement.Data.csproj",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Data\\StudentManagement.Data.csproj",
+              "RelativeToolTip": "StudentManagement.Data\\StudentManagement.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-16T17:57:33.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\Responses\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Common\\Responses\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\TWINKLE THAKUR\\source\\repos\\Project\\StudentManagement.Common\\Responses\\ApiResponse.cs",
+              "RelativeToolTip": "StudentManagement.Common\\Responses\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T18:03:50.839Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

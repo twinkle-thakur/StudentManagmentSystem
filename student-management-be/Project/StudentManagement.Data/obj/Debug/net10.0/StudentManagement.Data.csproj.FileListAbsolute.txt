@@ -1,0 +1,17 @@
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Data\bin\Debug\net10.0\StudentManagement.Data.deps.json
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Data\bin\Debug\net10.0\StudentManagement.Data.runtimeconfig.json
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Data\bin\Debug\net10.0\StudentManagement.Data.dll
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Data\bin\Debug\net10.0\StudentManagement.Data.pdb
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Data\bin\Debug\net10.0\StudentManagement.Common.dll
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Data\bin\Debug\net10.0\StudentManagement.Common.pdb
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Data\obj\Debug\net10.0\StudentManagement.Data.csproj.AssemblyReference.cache
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Data\obj\Debug\net10.0\StudentManagement.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Data\obj\Debug\net10.0\StudentManagement.Data.AssemblyInfoInputs.cache
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Data\obj\Debug\net10.0\StudentManagement.Data.AssemblyInfo.cs
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Data\obj\Debug\net10.0\StudentManagement.Data.csproj.CoreCompileInputs.cache
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Data\obj\Debug\net10.0\StudentM.AE15DA4A.Up2Date
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Data\obj\Debug\net10.0\StudentManagement.Data.dll
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Data\obj\Debug\net10.0\refint\StudentManagement.Data.dll
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Data\obj\Debug\net10.0\StudentManagement.Data.pdb
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Data\obj\Debug\net10.0\StudentManagement.Data.genruntimeconfig.cache
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Data\obj\Debug\net10.0\ref\StudentManagement.Data.dll

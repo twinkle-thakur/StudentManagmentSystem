@@ -1,0 +1,11 @@
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Common\bin\Debug\net10.0\StudentManagement.Common.deps.json
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Common\bin\Debug\net10.0\StudentManagement.Common.dll
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Common\bin\Debug\net10.0\StudentManagement.Common.pdb
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Common\obj\Debug\net10.0\StudentManagement.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Common\obj\Debug\net10.0\StudentManagement.Common.AssemblyInfoInputs.cache
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Common\obj\Debug\net10.0\StudentManagement.Common.AssemblyInfo.cs
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Common\obj\Debug\net10.0\StudentManagement.Common.csproj.CoreCompileInputs.cache
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Common\obj\Debug\net10.0\StudentManagement.Common.dll
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Common\obj\Debug\net10.0\refint\StudentManagement.Common.dll
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Common\obj\Debug\net10.0\StudentManagement.Common.pdb
+C:\Users\TWINKLE THAKUR\source\repos\Project\StudentManagement.Common\obj\Debug\net10.0\ref\StudentManagement.Common.dll
